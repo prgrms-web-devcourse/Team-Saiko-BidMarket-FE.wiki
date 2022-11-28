@@ -1,1 +1,6 @@
-Welcome to the Team-Saiko-BidMarket-FE wiki!
+- 메인 페이지
+- 검색 페이지
+- 상품 등록 페이지
+- 상품 상세 페이지
+- 채팅 페이지
+- 회원 정보 페이지
